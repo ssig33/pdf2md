@@ -10,5 +10,5 @@ pymupdf==1.26.3
     # via pdf2md
 requests==2.32.4
     # via pdf2md
-urllib3==2.5.0
+urllib3==2.6.3
     # via requests
